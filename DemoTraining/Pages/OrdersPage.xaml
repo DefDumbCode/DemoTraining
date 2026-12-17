@@ -27,14 +27,17 @@
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
 
-                        <StackPanel MinWidth="550" Margin="10">
-                            <TextBlock Text="{Binding Article}" FontWeight="Bold"/>
-                            <TextBlock Text="{Binding Statuses_.StatusName, StringFormat=Статус: {0}}" TextWrapping="Wrap"/>
-                            <TextBlock Text="{Binding PVZs_.FullAddress, StringFormat=ПВЗ: {0}}"/>
-                            <TextBlock Text="{Binding OrderDate, StringFormat=Дата заказа: {0}}"/>
-                        </StackPanel>
+                        <Border BorderThickness="2" BorderBrush="Black">
+                            <StackPanel MinWidth="550" Margin="10">
+                                <TextBlock Text="{Binding Article}" FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Statuses_.StatusName, StringFormat=Статус: {0}}" TextWrapping="Wrap"/>
+                                <TextBlock Text="{Binding PVZs_.FullAddress, StringFormat=ПВЗ: {0}}"/>
+                                <TextBlock Text="{Binding OrderDate, StringFormat=Дата заказа: {0}}"/>
+                            </StackPanel>
+                        </Border>
+                        
 
-                        <Border MaxWidth="110" Grid.Column="1">
+                        <Border BorderThickness="2" BorderBrush="Black" MaxWidth="110" Grid.Column="1">
                             <StackPanel VerticalAlignment="Center">
                                 <TextBlock Text="Дата доставки" TextWrapping="Wrap" TextAlignment="Center"/>
                                 <TextBlock Text="{Binding DeliverDate}" TextWrapping="Wrap" TextAlignment="Center"/>

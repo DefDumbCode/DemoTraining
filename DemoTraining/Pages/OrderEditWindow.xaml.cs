@@ -109,7 +109,7 @@ namespace DemoTraining.Pages
             }
 
             int code;
-            if(!int.TryParse(CodeTB.Text, out code))
+            if (!int.TryParse(CodeTB.Text, out code))
             {
                 MessageBox.Show("Код получения должен быть числом!");
                 return;
@@ -130,7 +130,7 @@ namespace DemoTraining.Pages
             if (_isNewOrder)
             {
                 _order.UserID = MainWindow.user.ID;
-                Core.Context.Orders_.Add( _order );
+                Core.Context.Orders_.Add(_order);
             }
             Core.Context.SaveChanges();
             MessageBox.Show("Изменения сохранены");
@@ -169,7 +169,7 @@ namespace DemoTraining.Pages
             }
 
             var delList = _order.OrderProducts_.ToList();
-            foreach(OrderProducts_ orderProds in delList)
+            foreach (OrderProducts_ orderProds in delList)
             {
                 Core.Context.OrderProducts_.Remove(orderProds);
             }

@@ -34,18 +34,6 @@ namespace DemoTraining.Pages
             if (MainWindow.user != null)
             {
                 Username = MainWindow.user.FullName;
-                if(MainWindow.user.RoleID == 1)
-                {
-                    OrdersBtn.Visibility = Visibility.Visible;
-                }
-                else if(MainWindow.user.RoleID == 2)
-                {
-                    OrdersBtn.Visibility = Visibility.Visible;
-                }
-                else
-                {
-                    OrdersBtn.Visibility = Visibility.Collapsed;
-                }
                 
             }
             else
