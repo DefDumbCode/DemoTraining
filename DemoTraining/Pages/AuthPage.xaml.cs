@@ -24,6 +24,8 @@ namespace DemoTraining.Pages
         public AuthPage()
         {
             InitializeComponent();
+            Application.Current.MainWindow.Title = "Авторизация";
+
         }
 
         private void LoginBtn_Click(object sender, RoutedEventArgs e)

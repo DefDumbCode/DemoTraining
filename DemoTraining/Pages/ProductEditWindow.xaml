@@ -29,7 +29,7 @@
                   SelectionChanged="CategoriesCB_SelectionChanged"/>
 
                 <TextBlock Text="Поставщик:"/>
-                <ComboBox x:Name="SellersCB" Width="120" DisplayMemberPath="Name" SelectedValuePath="Id"  Margin="5 0 10 0"
+                <ComboBox x:Name="SellersCB" Width="120" DisplayMemberPath="SupplierName" SelectedValuePath="Id"  Margin="5 0 10 0"
                   SelectionChanged="CategoriesCB_SelectionChanged"/>
             </StackPanel>
 
@@ -45,7 +45,7 @@
 
             <StackPanel Orientation="Horizontal" Margin="0 5">
                 <TextBlock Text="Размер товара:"/>
-                <ComboBox x:Name="SizesCB" Width="120" DisplayMemberPath="" SelectedValuePath="Id" Margin="5 0 10 0"
+                <ComboBox x:Name="SizesCB" Width="120" DisplayMemberPath="Size" SelectedValuePath="Id" Margin="5 0 10 0"
                           SelectionChanged="CategoriesCB_SelectionChanged"/>
             </StackPanel>
 
@@ -73,6 +73,8 @@
                 Click="CancelBtn_Click"
                 Margin="5"
                 Padding="15 5"/>
+
+                <Button x:Name="CalculateBtn" Content="Рассчитать стоимость" Click="CalculateBtn_Click" Visibility="Collapsed"/>
 
                 <Button x:Name="DeleteBtn" Content="Удалить"
                 Click="DeleteBtn_Click"

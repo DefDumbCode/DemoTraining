@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using WSUniversalLib;
 
 namespace DemoTraining.Pages
 {
@@ -56,6 +57,7 @@ namespace DemoTraining.Pages
                 ArticleTB.Text = _order.Article;
                 DeliverDatePicker.SelectedDate = _order.DeliverDate;
                 saved = true;
+                
             }
         }
 

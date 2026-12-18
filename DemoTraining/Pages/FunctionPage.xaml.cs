@@ -34,6 +34,14 @@ namespace DemoTraining.Pages
             if (MainWindow.user != null)
             {
                 Username = MainWindow.user.FullName;
+                if (MainWindow.user.RoleID != 3)
+                {
+                    OrdersBtn.Visibility = Visibility.Visible;
+                }
+                else
+                {
+                    OrdersBtn.Visibility = Visibility.Collapsed;
+                }
                 
             }
             else
@@ -49,6 +57,8 @@ namespace DemoTraining.Pages
         private void LoginBtn_Click(object sender, RoutedEventArgs e)
         {
             NavigationService.Navigate(new AuthPage());
+            Application.Current.MainWindow.Title = "Авторизация";
+
         }
 
         private void ProductsBtn_Click(object sender, RoutedEventArgs e)

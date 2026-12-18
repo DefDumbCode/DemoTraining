@@ -6,4 +6,5 @@
   </Configurations>
   <Project Path="DemoService/DemoService.vcxproj" Id="51bce954-ca71-4d74-a233-947197be3142" />
   <Project Path="DemoTraining/DemoTraining.csproj" Id="07790b41-a33a-4cef-a356-7285f022e4c2" />
+  <Project Path="WSUniversalLib/WSUniversalLib.csproj" Id="04638d7e-af37-47f7-a2c8-553c64f8dff8" />
 </Solution>

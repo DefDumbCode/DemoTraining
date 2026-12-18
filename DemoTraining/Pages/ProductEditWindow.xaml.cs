@@ -11,6 +11,7 @@ using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
+using WSUniversalLib;
 
 namespace DemoTraining.Pages
 {
@@ -229,6 +230,31 @@ namespace DemoTraining.Pages
             MessageBox.Show("Товар удален");
             saved = true;
             Close();
+        }
+
+        private void CalculateBtn_Click(object sender, RoutedEventArgs e)
+        {
+            int categoryid = (CategoriesCB.SelectedItem as Categories_).ID;
+            int supplierId = (SellersCB.SelectedItem as Suppliers_).ID;
+            int amount;
+            if (!int.TryParse(AmountTB.Text, out amount))
+            {
+                MessageBox.Show("Введено неправильное количество товара!");
+                return;
+            }
+            double price, discount;
+            if (!double.TryParse(PriceTB.Text, out price))
+            {
+                MessageBox.Show("Введена неправильная цена!");
+                return;
+            }
+
+            if (!double.TryParse(DiscountTB.Text, out discount))
+            {
+                MessageBox.Show("Введена неправильная скидка!");
+                return;
+            }
+            MessageBox.Show($"Стоимость заказа: {Calculation.GetQuantityForOrder(categoryid, supplierId, amount, price, discount/100)}");
         }
     }
 }
